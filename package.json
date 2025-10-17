@@ -1,0 +1,24 @@
+{
+  "name": "mern-event-booking",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "server": "node backend/server.js",
+    "server:dev": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "dev": "concurrently \"npm:server:dev\" \"npm:client\""
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.6.1",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.0"
+  }
+}
+
